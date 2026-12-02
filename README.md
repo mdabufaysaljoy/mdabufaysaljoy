@@ -1,6 +1,6 @@
 
 # Hi there 👋, I'm Faysal
-#### A Junior Front-end Developer.
+#### A Junior Web Developer.
 
 
 
